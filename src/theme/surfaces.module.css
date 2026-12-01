@@ -1,0 +1,5 @@
+/* Light reading surface placed on the dark page: restore dark text colors. */
+.light {
+  color: var(--mantine-color-black);
+  --mantine-color-dimmed: var(--mantine-color-gray-7);
+}

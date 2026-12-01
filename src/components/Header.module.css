@@ -1,0 +1,40 @@
+/* Header links, on the dark header. */
+.link {
+  display: block;
+  padding: 8px 12px;
+  border-radius: var(--mantine-radius-sm);
+  color: var(--mantine-color-gray-3);
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 500;
+  text-decoration: none;
+
+  @mixin hover {
+    color: var(--mantine-color-white);
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  &[data-active] {
+    color: var(--mantine-color-white);
+    background-color: rgba(255, 255, 255, 0.12);
+  }
+}
+
+/* Drawer links, on the light drawer (mobile menu). */
+.drawerLink {
+  display: block;
+  padding: 12px;
+  border-radius: var(--mantine-radius-sm);
+  color: var(--mantine-color-gray-8);
+  font-size: var(--mantine-font-size-md);
+  font-weight: 500;
+  text-decoration: none;
+
+  @mixin hover {
+    background-color: var(--mantine-color-gray-0);
+  }
+
+  &[data-active] {
+    color: var(--mantine-primary-color-filled);
+    background-color: var(--mantine-color-brand-0);
+  }
+}

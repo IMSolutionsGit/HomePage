@@ -1,0 +1,36 @@
+/* Hidden until focused with the keyboard (first Tab on the page). */
+.skipLink {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 8px 16px;
+  border-radius: var(--mantine-radius-sm);
+  background-color: var(--mantine-color-white);
+  color: var(--mantine-color-black);
+  font-size: var(--mantine-font-size-sm);
+  text-decoration: none;
+  transform: translateY(-200%);
+
+  &:focus {
+    transform: none;
+  }
+}
+
+.header {
+  background-color: var(--im-color-surface-darker);
+  border-bottom-color: var(--im-color-border-dark);
+}
+
+/* Dark page area: light text by default; Paper/Card switch back to dark text. */
+.main {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--im-color-surface-dark);
+  color: var(--mantine-color-white);
+  --mantine-color-dimmed: var(--mantine-color-gray-4);
+
+  &:focus {
+    outline: none;
+  }
+}

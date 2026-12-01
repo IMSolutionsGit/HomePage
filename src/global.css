@@ -1,0 +1,4 @@
+/* Dark page background, also visible on overscroll. */
+body {
+  background-color: var(--im-color-surface-dark);
+}

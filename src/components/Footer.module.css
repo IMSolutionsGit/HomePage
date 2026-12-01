@@ -1,0 +1,16 @@
+.footer {
+  background-color: var(--im-color-surface-darker);
+  border-top: 1px solid var(--im-color-border-dark);
+}
+
+.copyright {
+  color: var(--mantine-color-gray-4);
+}
+
+.link {
+  color: var(--mantine-color-gray-3);
+
+  @mixin hover {
+    color: var(--mantine-color-white);
+  }
+}
